@@ -21,9 +21,9 @@
 - `requirements.txt`：依赖清单
 
 ### 方式一：直接下载（推荐，Windows 免配环境）
-1. 前往 [Releases 页面](https://github.com/afan715/card-cropper-gui/releases/latest) 下载 `IDCrop-v1.0.0-win64.zip`（约 342 MB，已内置推理运行库）[cite: 22, 23]。
-2. 解压后双击 `IDCrop.exe` 即可使用[cite: 22, 23]。
-3. 首次运行会自动下载 `u2netp` 轻量模型权重，请保持网络畅通[cite: 1, 22]。
+1. 前往 [Releases 页面](https://github.com/afan715/card-cropper-gui/releases/latest) 下载 `IDCrop-v1.0.0-win64.zip`（约 342 MB，已内置推理运行库）。
+2. 解压后双击 `IDCrop.exe` 即可使用。
+3. 首次运行会自动下载 `u2netp` 轻量模型权重，请保持网络畅通
 
 ### 方式二：从源码运行（开发者）
 ```bash
