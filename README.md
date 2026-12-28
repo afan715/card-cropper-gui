@@ -20,8 +20,9 @@
 ```bash
 pip install -r requirements.txt
 python IDCrop.py
+```
 
-首次运行会自动下载 u2netp 模型。打包可选：
-
+首次运行会自动下载 `u2netp` 模型。打包可选：
 ```bash
 pyinstaller IDCrop.spec
+```
