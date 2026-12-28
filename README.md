@@ -30,3 +30,6 @@ python IDCrop.py
 ```bash
 pyinstaller IDCrop.spec
 ```
+
+首次启动会联网下载 u2netp 模型、可能需要几十秒到几分钟。
+导出失败优先关闭 Word/WPS。
